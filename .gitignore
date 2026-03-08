@@ -1,0 +1,33 @@
+# Build directory (contains Vial-QMK clone)
+build/
+
+# Compiled firmware files (keep in firmware/ for easy access)
+# Uncomment the line below if you don't want to track firmware binaries
+# firmware/
+
+# QMK build artifacts
+*.hex
+*.bin
+*.elf
+*.map
+*.eep
+*.lss
+*.sym
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Python cache (if using QMK CLI)
+__pycache__/
+*.pyc
+*.pyo
+
+# Temporary files
+*.tmp
+*.bak
+*.log
